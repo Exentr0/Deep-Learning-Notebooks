@@ -9,7 +9,7 @@
 
 ![Untitled design (1)](https://github.com/user-attachments/assets/aa863d57-373b-4522-8218-94084745f5ac)
 
-## 2. 2D & 3D Pose Estimation With ICP Refinement
+## 2. 2D & 3D Pose Estimation from RGB With ICP Refinement
 - Developed a deep learning–based 2D/3D pose estimation pipeline.
 - Implemented models predicting 2D positions and rotations in 2D/3D.
 - Used continuous rotation representations (cos/sin for 2D, rotation matrices + SVDO orthogonalization for 3D).
