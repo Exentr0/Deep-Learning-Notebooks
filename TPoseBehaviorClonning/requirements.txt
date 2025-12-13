@@ -1,0 +1,7 @@
+gym>=0.26.0
+numpy>=1.21.2,<1.23
+pygame==2.1.0
+pymunk==6.2.0
+shapely==1.8.2
+opencv-python==4.5.5.64
+torch==1.13.0
